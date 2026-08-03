@@ -80,7 +80,7 @@ Para entender la influencia de cada variable en el churn, se calcularon los Odds
 
 Este análisis ha proporcionado un modelo de Regresión Logística capaz de identificar factores clave que influyen en el abandono de clientes en FinanceGuard. Las variables `Age`, `Geography_Germany`, `Balance`, `IsActiveMember`, `Gender`, `NumOfProducts` y `CreditScore` son predictoras significativas.
 
-# README: Análisis de Churn Bancario con Modelos Avanzados
+# Análisis de Churn Bancario con Modelos Avanzados
 
 ## 1. Introducción
 Este Colab Notebook forma parte del **Avance 2 del proyecto FinanceGuard**, cuyo objetivo principal es **reducir la tasa de abandono de clientes bancarios (churn) al 15%** mediante la aplicación de modelos de machine learning avanzados y técnicas de optimización. Se busca superar el rendimiento de un modelo baseline (generalmente Regresión Logística) a través de algoritmos de ensamble y la optimización de hiperparámetros.
@@ -174,7 +174,7 @@ El análisis demuestra que los modelos de ensamble, especialmente el Stacking y 
 
 #Aprendizaje No supervisado. Segmentación de Clientes y Churn (Avance 3)
 
-## Objetivo
+# Objetivo
 Este Colab tiene como objetivo aplicar técnicas de clustering y reducción de dimensionalidad para identificar segmentos de clientes con comportamientos diferenciados y analizar su relación con la tasa de abandono (churn).
 
 ## 1. Carga de Datos y Librerías
